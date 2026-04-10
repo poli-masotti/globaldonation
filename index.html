@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sistema de Doações para ONGs Internacionais">
+    <title>GlobalDonate - Doações para ONGs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   
+    <header>
+        <div class="header-container">
+            
+            <a href="login.html" class="logo" title="Voltar para Login">
+                <img src="logo.png" alt="Logo GlobalDonate" width="50" height="50">
+                <span>GlobalDonate</span>
+            </a>
+
+           
+            <div class="user-info" role="banner">
+                <span>Olá, <strong>Voluntário</strong></span>
+                <img src="FotodoUsuário.png" alt="Foto de Usuário" class="avatar" aria-label="Foto do Usuário">
+            </div>
+        </div>
+
+        
+        <nav aria-label="Menu Principal">
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li>
+                    <a href="#doacoes" aria-haspopup="true">Doações ▼</a>
+                    <ul class="submenu">
+                        <li><a href="#nova-doacao">Nova Doação</a></li>
+                        <li><a href="#lista-doacoes">Ver Lista</a></li>
+                    </ul>
+                </li>
+                <li><a href="#sobre">Sobre</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <main id="inicio">
+        <section id="nova-doacao" class="container">
+            <h2>Registrar Nova Doação</h2>
+            
+           
+            <form id="form-doacao" aria-label="Formulário de Doação">
+                <input type="hidden" id="index-doacao">
+                
+                <div class="form-group">
+                    <label for="beneficiario">ONG Beneficiária:</label>
+                    <input type="text" id="beneficiario" placeholder="Ex: Instituto Alana" required aria-required="true">
+                </div>
+
+                <div class="form-group">
+                    <label for="pais">País:</label>
+                    <select id="pais" required aria-required="true">
+                        <option value="">Selecione...</option>
+                        <option value="Brasil">Brasil</option>
+                        <option value="EUA">EUA</option>
+                        <option value="India">Índia</option>
+                        <option value="Africa do Sul">África do Sul</option>
+                        <option value="China">China</option>
+                        <option value="Mexico">México</option>
+                        <option value="Argentina">Argentina</option>
+                        <option value="Portugal">Portugal</option>
+    
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="valor">Valor da Doação (R$):</label>
+                    <input type="number" id="valor" placeholder="Ex: 100.00" step="0.01" required aria-required="true">
+                </div>
+
+                <div class="form-group">
+                    <label for="data">Data da Doação:</label>
+                    <input type="date" id="data" required aria-required="true">
+                </div>
+
+                <div class="botoes-form">
+                    <button type="submit" id="btn-salvar">Cadastrar</button>
+                    <button type="button" id="btn-cancelar">Cancelar / Limpar</button>
+                </div>
+            </form>
+        </section>
+
+        <section id="lista-doacoes" class="container">
+            <h2>Lista de Doações</h2>
+            <table id="tabela-doacoes">
+                <thead>
+                    <tr>
+                        <th>ONG Beneficiária</th>
+                        <th>País</th>
+                        <th>Valor</th>
+                        <th>Data</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                </tbody>
+            </table>
+        </section>
+
+        
+        <section id="sobre" class="container">
+            <h2>Sobre o Projeto</h2>
+            <p>Esse é um site para fazer doações ao redor do mundo todo para instituições carentes. Venha com a gente mudar o mundo!</p>
+        </section>
+    </main>
+
+    
+    <footer>
+        <p>Desenvolvedor: <strong>Poliana Masotti</strong> - 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
